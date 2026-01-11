@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing Speed Test - Glassmorphism</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Animated Background Canvas -->
+    <canvas id="background-canvas" class="background-canvas"></canvas>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Glassmorphism Card -->
+        <div class="glass-card">
+            <!-- Header -->
+            <header class="header">
+                <h1 class="title">Typing Speed Test</h1>
+                <div class="header-controls">
+                    <!-- Language Selector -->
+                    <div class="language-selector">
+                        <label for="language-select" class="language-label">Language:</label>
+                        <select id="language-select" class="language-select">
+                            <option value="en">English</option>
+                            <option value="ar">العربية (Arabic)</option>
+                        </select>
+                    </div>
+                    <div class="timer-display">
+                        <span class="timer-label">Time</span>
+                        <span id="timer" class="timer-value">60</span>
+                        <span class="timer-unit">s</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Stats Panel -->
+            <div class="stats-panel">
+                <div class="stat-item">
+                    <span class="stat-label">WPM</span>
+                    <span id="wpm" class="stat-value">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Accuracy</span>
+                    <span id="accuracy" class="stat-value">100%</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Characters</span>
+                    <span id="characters" class="stat-value">0</span>
+                </div>
+            </div>
+
+            <!-- Typing Area -->
+            <div class="typing-container">
+                <div id="text-display" class="text-display"></div>
+                <textarea 
+                    id="typing-input" 
+                    class="typing-input" 
+                    autocomplete="off"
+                    autocorrect="off"
+                    autocapitalize="off"
+                    spellcheck="false"
+                ></textarea>
+            </div>
+
+            <!-- Controls -->
+            <div class="controls">
+                <button id="reset-btn" class="reset-btn">
+                    <span class="btn-icon">↻</span>
+                    <span class="btn-text">Restart</span>
+                </button>
+            </div>
+
+            <!-- Instructions -->
+            <div class="instructions">
+                <p>Start typing to begin the test. The timer will start automatically.</p>
+                <p class="warning-text">⚠️ You cannot delete or correct your typing. Type forward only!</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
